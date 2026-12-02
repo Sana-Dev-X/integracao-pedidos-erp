@@ -1,0 +1,22 @@
+server:
+  port: ${PORT:8080}
+spring:
+  application:
+    name: integracao-pedidos-erp
+  datasource:
+    url: ${DB_URL:jdbc:postgresql://localhost:5433/integracao_pedidos}
+    username: ${DB_USERNAME:integracao}
+    password: ${DB_PASSWORD:integracao123}
+  jpa:
+    hibernate:
+      ddl-auto: validate
+    open-in-view: false
+  flyway:
+    enabled: true
+springdoc:
+  swagger-ui:
+    path: /swagger-ui.html
+app:
+  admin:
+    username: ${ADMIN_USERNAME:admin}
+    password: ${ADMIN_PASSWORD:admin123}
